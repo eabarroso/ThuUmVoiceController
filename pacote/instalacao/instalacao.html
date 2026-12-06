@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thu'um Voice Controller - Instalação</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; background: #f4f1ec; color: #2b2118; margin: 0; line-height: 1.55; }
+  header { background: #8a4b1f; color: #fff; padding: 28px 24px; }
+  header h1 { margin: 0 0 6px; font-size: 26px; }
+  header p { margin: 0; opacity: .9; }
+  main { max-width: 860px; margin: 0 auto; padding: 24px; }
+  section { background: #fff; border-radius: 10px; padding: 22px 26px; margin-bottom: 22px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  h2 { margin-top: 0; color: #8a4b1f; font-size: 21px; }
+  h3 { color: #5a3a1c; font-size: 17px; margin-bottom: 6px; }
+  ol li, ul li { margin-bottom: 8px; }
+  code { background: #f0e7dc; padding: 2px 6px; border-radius: 4px; font-size: 14px; }
+  .aviso { background: #fff4e0; border-left: 4px solid #d98b1f; padding: 10px 14px; border-radius: 6px; margin: 12px 0; }
+  .pasta { background: #2b2118; color: #f4f1ec; padding: 12px 16px; border-radius: 8px; font-family: Consolas, monospace; font-size: 14px; white-space: pre; overflow-x: auto; }
+  figure { margin: 16px 0; text-align: center; }
+  figure img { max-width: 100%; border: 1px solid #d8cfc3; border-radius: 8px; }
+  figcaption { font-size: 14px; color: #6b5a48; margin-top: 6px; }
+  .botoes a { display: inline-block; background: #8a4b1f; color: #fff; text-decoration: none; padding: 10px 16px; border-radius: 6px; margin: 4px 6px 4px 0; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Thu'um Voice Controller</h1>
+  <p>Fale os shouts do Skyrim e o grito sai no jogo.</p>
+</header>
+
+<main>
+
+<section>
+  <h2>Antes de começar</h2>
+  <ul>
+    <li><strong>Versão do jogo:</strong> Skyrim Special Edition <strong>1.7.104</strong> (Anniversary Edition).</li>
+    <li><strong>SKSE64</strong> para essa versão do jogo.</li>
+    <li><strong>Address Library for SKSE Plugins</strong> para a mesma versão (fornece o arquivo <code>versionlib-1-7-104-0.bin</code>).</li>
+  </ul>
+  <div class="aviso">Sem o SKSE64 e a Address Library, o plugin não carrega e o shout não é executado.</div>
+</section>
+
+<section>
+  <h2>Passo 1 - Instalar a parte do jogo (mod)</h2>
+  <p>Extraia <code>ThuUmShout_mod.zip</code> <strong>direto na pasta do jogo</strong>, onde está o <code>SkyrimSE.exe</code>. Ao extrair, o arquivo <code>ThuUmShout.dll</code> deve ficar neste caminho:</p>
+  <div class="pasta">Skyrim Special Edition\Data\SKSE\Plugins\ThuUmShout.dll</div>
+  <div class="aviso">Se você usa a Vortex, instale o mod só por ela, ou só copie o arquivo manualmente. Não use os dois.</div>
+  <p class="botoes"><a href="../ThuUmShout_mod.zip">Baixar ThuUmShout_mod.zip</a></p>
+</section>
+
+<section>
+  <h2>Passo 2 - Instalar o programa</h2>
+  <ol>
+    <li>Extraia <code>ThuUmVoiceController_app.zip</code> em qualquer pasta do computador. <strong>Não</strong> extraia dentro da pasta do jogo.</li>
+    <li>Abra <code>ThuUmVoiceController\ThuUmVoiceController.exe</code>.</li>
+    <li>Escolha o microfone na janela principal e deixe o programa ouvindo.</li>
+  </ol>
+  <p class="botoes"><a href="../ThuUmVoiceController_app.zip">Baixar ThuUmVoiceController_app.zip</a></p>
+  <figure>
+    <img src="imagens/app_principal.png" alt="Janela principal do Thu'um Voice Controller">
+    <figcaption>Janela principal: escolha o microfone e acompanhe a captação.</figcaption>
+  </figure>
+</section>
+
+<section>
+  <h2>Passo 3 - Usar</h2>
+  <ol>
+    <li>Abra o Skyrim <strong>pelo SKSE64</strong> (SKSE64 Loader), não pelo atalho normal da Steam.</li>
+    <li>Carregue um save e deixe a janela do jogo <strong>focada</strong>.</li>
+    <li>Fale o shout no programa. O grito sai no jogo.</li>
+  </ol>
+  <h3>Nível pelo número de palavras</h3>
+  <ul>
+    <li>1 palavra: nível 1 (grito curto)</li>
+    <li>2 palavras: nível 2 (grito médio)</li>
+    <li>3 palavras: nível 3 (grito longo)</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Se algo não funcionar</h2>
+  <ul>
+    <li><strong>Nada acontece no jogo:</strong> confirme que o Skyrim está aberto, com a janela focada, e que foi iniciado pelo SKSE64.</li>
+    <li><strong>O plugin não carrega:</strong> confira se o SKSE64 e a Address Library são da versão 1.7.104.</li>
+    <li><strong>Log do plugin:</strong> <code>Documentos\My Games\Skyrim Special Edition\SKSE\ThuUmShout.log</code>. Ele mostra cada shout recebido e o nível usado.</li>
+  </ul>
+</section>
+
+</main>
+</body>
+</html>
