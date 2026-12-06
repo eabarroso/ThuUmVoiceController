@@ -1,0 +1,10 @@
+{
+  "PastaModelo": "modelos/sherpa-onnx-streaming-zipformer-en-2023-06-26",
+  "Encoder": "encoder-epoch-99-avg-1-chunk-16-left-64.int8.onnx",
+  "Decoder": "decoder-epoch-99-avg-1-chunk-16-left-64.int8.onnx",
+  "Joiner": "joiner-epoch-99-avg-1-chunk-16-left-64.int8.onnx",
+  "Tokens": "tokens.txt",
+  "BpeModel": "bpe.model",
+  "SilencioFimFraseMs": 700,
+  "SilencioLongoMs": 1500
+}

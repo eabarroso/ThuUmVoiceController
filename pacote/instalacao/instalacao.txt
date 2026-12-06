@@ -1,0 +1,67 @@
+THU'UM VOICE CONTROLLER - INSTRUÇÕES DE INSTALAÇÃO
+====================================================
+
+O Thu'um Voice Controller tem duas partes:
+  1. A MOD (plugin do jogo): um arquivo que vai dentro da pasta do Skyrim.
+  2. O PROGRAMA: ouve a sua voz e envia o shout ao jogo. Ele NÃO vai dentro da pasta do jogo.
+
+
+ANTES DE COMEÇAR
+----------------
+Versão do jogo: Skyrim Special Edition 1.7.104 (Anniversary Edition).
+
+Instale antes:
+  - SKSE64 para essa versão do jogo.
+  - Address Library for SKSE Plugins para a mesma versão (fornece o arquivo versionlib-1-7-104-0.bin).
+
+Sem o SKSE64 e a Address Library, o plugin não carrega e o shout não é executado.
+
+
+PASSO 1 - INSTALAR A MOD (parte do jogo)
+----------------------------------------
+1. Extraia o arquivo ThuUmShout_mod.zip DIRETO na pasta do jogo, onde está o SkyrimSE.exe.
+2. Depois de extrair, o arquivo ThuUmShout.dll deve ficar neste caminho:
+
+   Skyrim Special Edition\Data\SKSE\Plugins\ThuUmShout.dll
+
+ATENÇÃO: se você usa a Vortex, instale a mod só pela Vortex, ou só copie o arquivo manualmente.
+Não use os dois ao mesmo tempo.
+
+[IMAGEM 1: pasta do jogo com a pasta Data\SKSE\Plugins\ThuUmShout.dll]
+
+
+PASSO 2 - INSTALAR O PROGRAMA
+-----------------------------
+1. Extraia o arquivo ThuUmVoiceController_app.zip em qualquer pasta do computador.
+   NÃO extraia dentro da pasta do jogo.
+2. Abra a pasta ThuUmVoiceController e execute ThuUmVoiceController.exe.
+3. Na janela principal, escolha o microfone e deixe o programa ouvindo.
+
+[IMAGEM 2: janela principal do programa, com o microfone escolhido]
+
+
+PASSO 3 - USAR
+--------------
+1. Abra o Skyrim PELO SKSE64 (SKSE64 Loader), e não pelo atalho normal da Steam.
+2. Carregue um save e deixe a janela do jogo em primeiro plano (focada).
+3. Fale o shout no programa. O grito sai no jogo.
+
+Nível pelo número de palavras:
+  - 1 palavra:  nível 1 (grito curto)
+  - 2 palavras: nível 2 (grito médio)
+  - 3 palavras: nível 3 (grito longo)
+
+[IMAGEM 3: Skyrim em jogo, com o shout sendo executado]
+
+
+SE ALGO NÃO FUNCIONAR
+---------------------
+- Nada acontece no jogo:
+  Confirme que o Skyrim está aberto, com a janela em primeiro plano, e que foi iniciado pelo SKSE64.
+
+- O plugin não carrega:
+  Confira se o SKSE64 e a Address Library são da versão 1.7.104.
+
+- Log do plugin:
+  Documentos\My Games\Skyrim Special Edition\SKSE\ThuUmShout.log
+  O log mostra cada shout recebido e o nível usado.

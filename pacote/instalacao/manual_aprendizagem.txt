@@ -1,0 +1,98 @@
+THU'UM VOICE CONTROLLER - MANUAL DA APRENDIZAGEM
+=================================================
+
+O que é a aprendizagem
+----------------------
+Cada pessoa fala as palavras de um shout de um jeito diferente. Quando o programa não
+reconhece o que você disse, a aprendizagem permite ensinar a ele a sua forma de falar.
+Depois de ensinado, da próxima vez ele reconhece aquela grafia.
+
+Exemplo: você fala "woodnah" e o programa não entende. Você ensina que "woodnah" é o
+shout "Wuld Nah Kest" (as palavras Wuld + Nah). Depois disso, "woodnah" passa a ser
+reconhecido como esse shout.
+
+
+A opção "Ligar Aprendizagem"
+----------------------------
+Fica no grupo "Aprendizagem", na janela principal.
+
+- LIGADA: se nenhum shout for reconhecido, abre a janela "Reconhecimento" perguntando se
+  você quer ensinar a grafia ouvida.
+- DESLIGADA: o resultado aparece só na barra de status, sem perguntar nada.
+
+A opção fica salva. Deixe ligada para poder ensinar.
+
+
+Quando a janela de ensino aparece
+---------------------------------
+A janela "Reconhecimento" aparece somente quando NENHUM shout parecido foi encontrado.
+Ela mostra o que foi ouvido, por exemplo:
+
+    Ouvi: "woodnah"
+    Não encontrei nenhum shout parecido.
+    Quer ensinar essa grafia a um shout?
+
+- Clique em "Ensinar" para abrir a janela de ensino.
+- Clique em "OK" para ignorar.
+
+Atenção: quando dois ou mais shouts parecem iguais (empate), o programa NÃO executa nada
+e também não abre a janela de ensino. Nesse caso, o resultado aparece só na barra de status.
+
+
+Como ensinar (janela "Ensinar grafia")
+--------------------------------------
+1. Em "Shout", escolha o shout que você queria falar.
+2. Em "Palavras que queria dizer", marque as palavras que você tentou falar.
+3. Em "Grafia ouvida", confira o texto que o programa ouviu. Ele já vem preenchido.
+   Para mais de uma grafia, separe por vírgula. Exemplo: woodnah, wudnah
+4. Clique em "Salvar".
+
+Existem dois casos:
+
+  a) UMA palavra marcada
+     A grafia vira uma forma alternativa daquela palavra.
+     Exemplo: marcar "Wuld" e informar "wood" faz "wood" valer como "Wuld".
+
+  b) DUAS OU MAIS palavras marcadas
+     A grafia vira um sinônimo da sequência inteira.
+     Exemplo: marcar "Wuld" e "Nah" e informar "woodnah" faz "woodnah" valer como
+     "Wuld Nah".
+
+Se a grafia que você quer salvar já é usada por outra palavra, o programa pergunta:
+"Possível conflito... Salvar mesmo assim?". Responda "Não" se não tiver certeza, para não
+confundir shouts diferentes.
+
+Depois de "Salvar", o efeito é imediato. Não é preciso reiniciar o programa.
+
+
+Ver e remover aprendizados
+--------------------------
+Clique em "Aprendizados..." na janela principal. Aparece a lista do que você ensinou, no
+formato:
+
+    palavra: Wuld  ←  wood
+    sequência: Wuld Nah (Wuld Nah Kest)  ←  woodnah
+
+Para remover um item errado, selecione-o e apague. Ao fechar a janela, o programa atualiza
+o reconhecimento na hora.
+
+Use isso para corrigir ensinamentos errados ou que tenham virado confusão.
+
+
+Dicas
+-----
+- Ensine só o que o programa realmente ouviu errado. Não ensine grafias genéricas, como
+  "a" ou "o", porque elas podem ser confundidas com outras palavras.
+- Quando algo der errado, abra "Aprendizados..." e remova o item.
+- Os aprendizados ficam na pasta "Aprendizados", ao lado do ThuUmVoiceController.exe.
+  Essa pasta é só sua: não envie para outras pessoas se não quiser.
+- Para começar do zero, feche o programa e apague a pasta "Aprendizados". Ao abrir de
+  novo, o programa volta a usar só as grafias de fábrica.
+
+
+Resumo rápido
+-------------
+1. Deixe "Ligar Aprendizagem" marcada.
+2. Fale o shout. Se aparecer "Não encontrei nenhum shout parecido", clique em "Ensinar".
+3. Escolha o shout, marque as palavras que você queria dizer e confirme a grafia ouvida.
+4. Clique em "Salvar". Pronto: já vale na próxima fala.
