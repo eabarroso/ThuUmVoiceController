@@ -1,0 +1,22 @@
+COMO REMONTAR O ThuUmVoiceController.zip
+=========================================
+
+O ThuUmVoiceController.zip foi dividido em 5 partes para caber no GitHub:
+
+  ThuUmVoiceController.zip.part1
+  ThuUmVoiceController.zip.part2
+  ThuUmVoiceController.zip.part3
+  ThuUmVoiceController.zip.part4
+  ThuUmVoiceController.zip.part5
+
+Antes de extrair, junte as partes em um único arquivo.
+
+1. Baixe as 5 partes para a mesma pasta (ex.: C:\ThuUmVoice).
+2. Abra o PowerShell ou o Prompt de Comando nessa pasta e rode:
+
+   copy /b ThuUmVoiceController.zip.part1+ThuUmVoiceController.zip.part2+ThuUmVoiceController.zip.part3+ThuUmVoiceController.zip.part4+ThuUmVoiceController.zip.part5 ThuUmVoiceController.zip
+
+3. Confira que o arquivo ThuUmVoiceController.zip foi criado com cerca de 252 MB.
+4. Extraia ThuUmVoiceController.zip normalmente. Dentro dele ficam as pastas mod\ e app\.
+
+Depois, siga o MANUAL_DE_INSTALACAO.txt, que fica nesta mesma pasta do repositório (pacote\).
