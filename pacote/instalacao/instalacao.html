@@ -20,7 +20,6 @@
   figure { margin: 16px 0; text-align: center; }
   figure img { max-width: 100%; border: 1px solid #d8cfc3; border-radius: 8px; }
   figcaption { font-size: 14px; color: #6b5a48; margin-top: 6px; }
-  .botoes a { display: inline-block; background: #8a4b1f; color: #fff; text-decoration: none; padding: 10px 16px; border-radius: 6px; margin: 4px 6px 4px 0; }
 </style>
 </head>
 <body>
@@ -38,42 +37,33 @@
     <li><strong>Versão do jogo:</strong> Skyrim Special Edition <strong>1.7.104</strong> (Anniversary Edition).</li>
     <li><strong>SKSE64</strong> para essa versão do jogo.</li>
     <li><strong>Address Library for SKSE Plugins</strong> para a mesma versão (fornece o arquivo <code>versionlib-1-7-104-0.bin</code>).</li>
-    <li><strong>.NET 9 Desktop Runtime (x64)</strong>, para o programa. Baixe em <a href="https://dotnet.microsoft.com/download/dotnet/9.0">dotnet.microsoft.com</a> (escolha "Windows Desktop Runtime x64").</li>
   </ul>
-  <div class="aviso">Sem o SKSE64 e a Address Library, o plugin não carrega e o shout não é executado. Sem o .NET 9 Desktop Runtime, o programa não abre.</div>
-  <p class="botoes"><a href="../ThuUmShout_mod.zip">Baixar ThuUmShout_mod.zip</a></p>
+  <div class="aviso">Sem o SKSE64 e a Address Library, o plugin não carrega e o shout não é executado. O programa não precisa de nada instalado: o .NET já vem dentro da pasta <code>app</code>.</div>
 </section>
 
 <section>
-  <h2>Passo 1 - Extrair o zip</h2>
+  <h2>Passo 1 - Remontar e extrair o zip</h2>
   <ol>
-    <li>Extraia <code>ThuUmShout_mod.zip</code> em uma pasta qualquer do computador (ex.: <code>C:\ThuUmVoice</code>). <strong>Não</strong> extraia direto dentro da pasta do jogo.</li>
-    <li>Dentro dela você terá <code>Data\</code> (a mod, para o jogo), <code>ThuUmVoiceController\</code> (o programa) e <code>LEIA-ME.txt</code>.</li>
+    <li>Baixe as 5 partes <code>ThuUmVoiceController.zip.part1</code> a <code>part5</code> para a mesma pasta.</li>
+    <li>Remonte o arquivo conforme <code>REMONTAR_ZIP.txt</code> (nesta pasta <code>pacote</code> do repositório).</li>
+    <li>Extraia <code>ThuUmVoiceController.zip</code> em uma pasta qualquer do computador (ex.: <code>C:\ThuUmVoice</code>). <strong>Não</strong> extraia direto dentro da pasta do jogo.</li>
+    <li>Dentro dela você terá <code>mod\</code> (a mod, para o jogo) e <code>app\</code> (o programa).</li>
   </ol>
 </section>
 
 <section>
   <h2>Passo 2 - Instalar a parte do jogo (mod)</h2>
-  <p>Copie a pasta <code>Data</code> para dentro da pasta do jogo, onde está o <code>SkyrimSE.exe</code>. Se o Windows perguntar, confirme em "Mesclar" / "Substituir". Depois da cópia, o arquivo <code>ThuUmShout.dll</code> deve ficar neste caminho:</p>
+  <p>Copie a pasta <code>Data</code> de dentro de <code>mod\</code> para dentro da pasta do jogo, onde está o <code>SkyrimSE.exe</code>. Se o Windows perguntar, confirme em "Mesclar" / "Substituir". Depois da cópia, o arquivo <code>ThuUmShout.dll</code> deve ficar neste caminho:</p>
   <div class="pasta">Skyrim Special Edition\Data\SKSE\Plugins\ThuUmShout.dll</div>
   <div class="aviso">Se você usa a Vortex, instale o mod só por ela, ou só copie o arquivo manualmente. Não use os dois.</div>
 </section>
 
 <section>
-  <h2>Passo 3 - Adicionar os modelos de reconhecimento (obrigatório)</h2>
-  <p>Os modelos de voz não vêm no zip, por causa do tamanho. Baixe-os e coloque em <code>ThuUmVoiceController\modelos\</code>:</p>
-  <ul>
-    <li><code>ggml-base.bin</code> (Whisper base, cerca de 141 MB)</li>
-    <li>Pasta <code>sherpa-onnx-streaming-zipformer-en-2023-06-26\</code> (completa)</li>
-  </ul>
-  <div class="aviso">Sem os modelos, o programa abre mas não reconhece a fala.</div>
-</section>
-
-<section>
-  <h2>Passo 4 - Instalar o programa</h2>
+  <h2>Passo 3 - Usar o programa</h2>
   <ol>
-    <li>Abra a pasta <code>ThuUmVoiceController</code> e execute <code>ThuUmVoiceController.exe</code>.</li>
+    <li>Abra a pasta <code>app\ThuUmVoiceController</code> e execute <code>ThuUmVoiceController.exe</code>.</li>
     <li>Escolha o microfone na janela principal e deixe o programa ouvindo.</li>
+    <li>Se o Windows pedir permissão para o microfone, permita.</li>
   </ol>
   <figure>
     <img src="imagens/app_principal.png" alt="Janela principal do Thu'um Voice Controller">
@@ -82,7 +72,7 @@
 </section>
 
 <section>
-  <h2>Passo 5 - Usar</h2>
+  <h2>Passo 4 - Jogar</h2>
   <ol>
     <li>Abra o Skyrim <strong>pelo SKSE64</strong> (SKSE64 Loader), não pelo atalho normal da Steam.</li>
     <li>Carregue um save e deixe a janela do jogo <strong>focada</strong>.</li>
@@ -101,8 +91,7 @@
   <ul>
     <li><strong>Nada acontece no jogo:</strong> confirme que o Skyrim está aberto, com a janela focada, e que foi iniciado pelo SKSE64.</li>
     <li><strong>O plugin não carrega:</strong> confira se o SKSE64 e a Address Library são da versão 1.7.104.</li>
-    <li><strong>O programa não abre:</strong> confirme que o .NET 9 Desktop Runtime (x64) está instalado.</li>
-    <li><strong>O programa abre mas não reconhece a fala:</strong> confirme que a pasta <code>modelos</code> está em <code>ThuUmVoiceController\modelos\</code>.</li>
+    <li><strong>O programa abre mas não reconhece a fala:</strong> confirme que a pasta <code>modelos</code> está em <code>app\ThuUmVoiceController\modelos\</code> e que o microfone certo está selecionado.</li>
     <li><strong>Log do plugin:</strong> <code>Documentos\My Games\Skyrim Special Edition\SKSE\ThuUmShout.log</code>. Ele mostra cada shout recebido e o nível usado.</li>
   </ul>
 </section>
