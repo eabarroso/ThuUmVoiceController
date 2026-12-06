@@ -363,3 +363,10 @@ MigrationBackup/
 FodyWeavers.xsd
 # Modelos de reconhecimento (grandes; obtidos separadamente)
 modelos/
+
+# Plugin SKSE: saidas de build e dependencias baixadas
+SkyrimPlugin/build/
+SkyrimPlugin/out/
+SkyrimPlugin/extern/vcpkg/
+SkyrimPlugin/dlls_plugin/
+SkyrimPlugin/extern/CommonLibSSE-NG-old-2024/
