@@ -1,0 +1,8 @@
+{
+  "ModeloCaminho": "modelos/ggml-base.bin",
+  "Idioma": "en",
+  "FeixeBusca": 5,
+  "SilencioMs": 700,
+  "MinimoMs": 300,
+  "MaximoSegundos": 5
+}
